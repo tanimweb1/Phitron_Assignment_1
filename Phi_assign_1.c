@@ -20,6 +20,29 @@ printf("I want to give my 100%% dedication to learn!\tI will succeed one day.");
 
 
 
+// 03
+
+1
+#include<stdio.h>
+2
+int main(){
+3
+​
+4
+long long int a,b;
+5
+scanf("%lld%lld",&a,&b);
+6
+printf("%lld",a*b);
+7
+​
+8
+    return 0;
+9
+}
+
+
+
 
 
 
