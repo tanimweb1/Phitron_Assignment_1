@@ -1,3 +1,30 @@
+// 01
+
+#include<stdio.h>
+2
+int main(){
+3
+​
+4
+printf("Hello, world! I am learning C programming language. ^_^\n");
+5
+printf("Programming is fun and challenging. /\\/\\/\\\n");
+6
+printf("I want to give my 100%% dedication to learn!\tI will succeed one day.");
+7
+    return 0;
+8
+}
+
+
+
+
+
+
+
+
+// 04
+
 #include<stdio.h>
 int main(){
 
